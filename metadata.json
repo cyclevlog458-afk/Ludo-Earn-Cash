@@ -1,0 +1,6 @@
+{
+  "name": "Ludo Earn Cash",
+  "description": "Play Ludo and earn virtual cash by participating in exciting tournaments, inviting friends, and daily rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

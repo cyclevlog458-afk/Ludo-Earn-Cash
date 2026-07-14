@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "244415668352",
+    "firebase_url": "https://ludoearncash-default-rtdb.firebaseio.com",
+    "project_id": "ludoearncash",
+    "storage_bucket": "ludoearncash.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:244415668352:android:396965a2d82797132f4665",
+        "android_client_info": {
+          "package_name": "Ludo.Earn.Cash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANDLzlMfEoFE05Nn_8uW2kDuf2m7Hh1HQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
